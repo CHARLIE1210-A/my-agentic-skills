@@ -1,0 +1,44 @@
+{
+  "$schema": "https://skillsmp.com/schemas/skills.json",
+  "name": "my-agentic-skills",
+  "description": "A curated collection of specialized agentic skills for automation, system maintenance, and project organization.",
+  "version": "1.0.0",
+  "author": "User",
+  "repository": "https://github.com/<username>/my-agentic-skills",
+  "skills": [
+    {
+      "name": "project-cleanup",
+      "displayName": "Project Cleanup Skill",
+      "description": "Scans directories to discover software projects, analyzes disk usage, classifies activity, and safely removes or archives unwanted build artifacts and environments with human approval.",
+      "path": "skills/project-repository-cleanup",
+      "entrypoint": "SKILL.md",
+      "dependencies": {
+        "python": ">=3.8"
+      },
+      "tags": [
+        "project-cleanup",
+        "workspace-maintenance",
+        "automation",
+        "cleaner"
+      ]
+    },
+    {
+      "name": "windows-file-organizer",
+      "displayName": "Windows File Organization Manager",
+      "description": "Intelligent file organization manager with filesystem MCP integration for scanning, classifying, planning, confirming, and executing file organization tasks.",
+      "path": "skills/windows-file-organizer",
+      "entrypoint": "SKILL.md",
+      "dependencies": {
+        "mcp": [
+          "filesystem"
+        ]
+      },
+      "tags": [
+        "file-organizer",
+        "windows",
+        "filesystem-mcp",
+        "maintenance"
+      ]
+    }
+  ]
+}
